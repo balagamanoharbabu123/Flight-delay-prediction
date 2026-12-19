@@ -1,0 +1,93 @@
+{
+  "best_model": "Decision Tree",
+  "model_files": {
+    "Logistic Regression": "logistic_regression.joblib",
+    "Decision Tree": "decision_tree.joblib",
+    "Random Forest": "random_forest.joblib"
+  },
+  "test_rows": 30000,
+  "train_rows": 120000,
+  "delayed_share": 0.8661666666666666,
+  "results": {
+    "Baseline (always Delayed)": {
+      "accuracy": 0.8661666666666666,
+      "precision": 0.8661666666666666,
+      "recall": 1.0,
+      "f1": 0.9282843618826472,
+      "f1_macro": 0.4641421809413236,
+      "roc_auc": 0.5,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 4015,
+        "fn": 0,
+        "tp": 25985
+      }
+    },
+    "Logistic Regression": {
+      "accuracy": 0.8156333333333333,
+      "precision": 0.9591039683964805,
+      "recall": 0.8222051183375024,
+      "f1": 0.8853940034396304,
+      "f1_macro": 0.707114754509661,
+      "roc_auc": 0.8536019559133526,
+      "confusion_matrix": {
+        "tn": 3104,
+        "fp": 911,
+        "fn": 4620,
+        "tp": 21365
+      }
+    },
+    "Decision Tree": {
+      "accuracy": 0.9318,
+      "precision": 0.958022423755405,
+      "recall": 0.9634789301520108,
+      "f1": 0.9607429295061207,
+      "f1_macro": 0.8505820711981251,
+      "roc_auc": 0.8561781140618774,
+      "confusion_matrix": {
+        "tn": 2918,
+        "fp": 1097,
+        "fn": 949,
+        "tp": 25036
+      }
+    },
+    "Random Forest": {
+      "accuracy": 0.9152666666666667,
+      "precision": 0.9588928473554399,
+      "recall": 0.9425822589955744,
+      "f1": 0.9506675981990375,
+      "f1_macro": 0.8253101919229371,
+      "roc_auc": 0.856174816824823,
+      "confusion_matrix": {
+        "tn": 2965,
+        "fp": 1050,
+        "fn": 1492,
+        "tp": 24493
+      }
+    }
+  },
+  "feature_importance": {
+    "Origin_Congestion_Index": 0.4587964928829856,
+    "Turnaround_Risk_Index": 0.26804079019878174,
+    "Peak_Hour": 0.09345975038660886,
+    "Origin_Airport": 0.07013471473025877,
+    "Previous_Flight_Delay_Minutes": 0.029504249596092175,
+    "Scheduled_Departure_Hour": 0.020110871202797524,
+    "Destination_Airport": 0.018483621110650175,
+    "Day_of_Week": 0.011288926097823214,
+    "Is_Weekend": 0.009723095753963358,
+    "Rainfall_mm": 0.0027977029160027515,
+    "Humidity_pct": 0.002343308817786667,
+    "Wind_Speed_kmh": 0.002319005461008029,
+    "Temperature_C": 0.0023019047027584604,
+    "Cloud_Cover_pct": 0.002147647330056564,
+    "Visibility_km": 0.0020295512914592687,
+    "Scheduled_Departure_Minute": 0.0019342539792451127,
+    "Airline": 0.0019294748675072004,
+    "Weather": 0.0013649344113009902,
+    "Month": 0.0012897042629134883
+  },
+  "dropped_for_leakage": [
+    "Departure_Delay"
+  ]
+}

@@ -1,0 +1,76 @@
+=== 1. DATASET LOADED ===
+Rows: 150,000 | Columns: 23
+
+=== 2. COLUMNS AND DATA TYPES ===
+Flight_Date                          str
+Airline                              str
+Flight_Number                        str
+Origin_Airport                       str
+Destination_Airport                  str
+Scheduled_Departure_Hour           int64
+Scheduled_Departure_Minute         int64
+Day_of_Week                        int64
+Month                              int64
+Is_Weekend                         int64
+Peak_Hour                          int64
+Weather                              str
+Temperature_C                    float64
+Humidity_pct                     float64
+Wind_Speed_kmh                   float64
+Visibility_km                    float64
+Rainfall_mm                      float64
+Cloud_Cover_pct                  float64
+Origin_Congestion_Index          float64
+Previous_Flight_Delay_Minutes      int64
+Turnaround_Risk_Index            float64
+Departure_Delay                    int64
+Delay_Target                       int64
+
+=== 3. MISSING VALUES === 
+Total missing values: 0
+
+=== 4. DUPLICATE ROWS ===
+Duplicate rows: 0
+
+=== 5. DATE CHECK ===
+Invalid dates: 0
+Date range: 2023-01-01  ->  2025-12-30
+
+=== 6. VALIDATION CHECKS ===
+OK   Invalid target values (not 0/1): 0
+OK   Invalid departure hour (not 0-23): 0
+OK   Invalid departure minute (not 0-59): 0
+OK   Humidity outside 0-100: 0
+OK   Cloud cover outside 0-100: 0
+OK   Negative rainfall: 0
+OK   Origin == Destination: 0
+OK   Day_of_Week does not match date: 0
+OK   Month does not match date: 0
+
+--- Extra observations ---
+Class balance ->
+Delay_Target
+1    0.866
+0    0.134
+Airport codes with 4 letters (ICAO style, others are 3-letter IATA): ['VOBL', 'VOPC', 'VOPN']
+Weather categories:
+Weather
+Clear/Partly Cloudy    119250
+Rain                    28801
+Heavy Rain               1945
+Cloudy                      4
+
+=== 7. OUTLIER CHECK (IQR rule, reported not removed) ===
+Temperature_C                    outliers:     76 (0.05%)
+Humidity_pct                     outliers:  1,038 (0.69%)
+Wind_Speed_kmh                   outliers:  4,666 (3.11%)
+Visibility_km                    outliers:  1,163 (0.78%)
+Rainfall_mm                      outliers:  8,692 (5.79%)
+Cloud_Cover_pct                  outliers:    633 (0.42%)
+Origin_Congestion_Index          outliers:    969 (0.65%)
+Previous_Flight_Delay_Minutes    outliers:  4,873 (3.25%)
+Turnaround_Risk_Index            outliers:  1,369 (0.91%)
+Outliers look like real extreme weather / busy days, so we keep them.
+
+=== 8. SAVED === 
+Cleaned file: /home/claude/flight-delay-prediction/data/processed/flight_delay_clean.csv  (150,000 rows)
