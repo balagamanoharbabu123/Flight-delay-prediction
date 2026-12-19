@@ -62,6 +62,18 @@ streamlit run app.py
 ```
 
 The app opens at http://localhost:8501.
+## Screenshots
+<img width="960" height="439" alt="Screenshot 2026-12-19 105628" src="https://github.com/user-attachments/assets/8403a598-1011-42e9-9386-94062e62ac77" />
+<img width="960" height="438" alt="Screenshot 2026-12-19 105702" src="https://github.com/user-attachments/assets/0afc06e1-617d-42b1-bfc2-a2f4a6ea9813" />
+<img width="960" height="445" alt="Screenshot 2026-12-19 105715" src="https://github.com/user-attachments/assets/c38dafb1-3181-40fc-93ef-11c1b5ca9d79" />
+<img width="960" height="438" alt="Screenshot 2026-12-19 105740" src="https://github.com/user-attachments/assets/784ed0ee-1001-441f-a8e0-071829724a01" />
+<img width="960" height="445" alt="Screenshot 2026-12-19 105808" src="https://github.com/user-attachments/assets/65e3cc9e-2cf0-4ede-8651-a0ce52ee31ce" />
+<img width="1920" height="888" alt="image" src="https://github.com/user-attachments/assets/630657a8-b1b1-4090-9553-16ab9b46d741" />
+
+
+
+
+
 
 ## App pages
 - **Home** – summary and key numbers
